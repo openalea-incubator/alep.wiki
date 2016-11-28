@@ -6,5 +6,5 @@ This wiki contains:
 * [Contribution Guidelines](wiki/guidelines)
 
 * Alep Tutorials
-  - [Wheat / Septoria](wiki/wheatsepto)
-  - [How to extend Alep?](wiki/extension)
+  - [Wheat / Septoria](wiki/tutorial/wheatsepto)
+  - [How to extend Alep?](wiki/tutorial/extension)
