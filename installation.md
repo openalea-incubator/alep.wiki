@@ -8,6 +8,7 @@
   - update Adel versiion:
         - uninstall Adel
         - re-install adel form github - openalea-incubator / adel
+  - update openalea/mtg version from github/openalea/mtg
   - install alep form openalea incubator
 
 
