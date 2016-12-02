@@ -8,3 +8,4 @@ This wiki contains:
 * Alep Tutorials
   - [Wheat / Septoria](wiki/tutorial/wheatsepto)
   - [How to extend Alep?](wiki/tutorial/extension)
+* [Minutes](wiki/minutes)
