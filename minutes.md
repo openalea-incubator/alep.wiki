@@ -15,4 +15,9 @@
          1. add a new emission/lesion/dispersal model that is a function of rain
 
   - TODO:
-    * Add a dispersal model for septoria used in the Septo3d
+    1. Minimalistic Dynamic pathosystem
+      - Plant growth (loop)
+      - at each step:
+        - lesion will disperse, develop and infect on canopy
+    2. Add a dispersal model for septoria used in the Septo3d
+    3. How to contribute with new components (architecture, dispersal, Lesion, ...)
